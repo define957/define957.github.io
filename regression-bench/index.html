@@ -1,0 +1,35 @@
+---
+layout: default
+title: Regression Benchmark
+---
+
+<section class="card">
+  <h2><i class="fa-solid fa-chart-line section-icon"></i> Regression Datasets</h2>
+  <div class="bench-scroll">
+  <table class="bench-table">
+    <thead>
+      <tr>
+        <th>Dataset</th>
+        <th>Samples</th>
+        <th>Features</th>
+        <th>Target</th>
+        <th>SOURCE</th>
+        <th>Download</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>compactiv</td>
+        <td>8192</td>
+        <td>21</td>
+        <td>usr</td>
+        <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=49" target="_blank" rel="noopener noreferrer">KEEL</a></td>
+        <td class="bench-actions">
+          <a class="bench-btn" href="{{ '/regression-bench/compactiv.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
+          <a class="bench-btn" href="{{ '/regression-bench/compactiv.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+</section>
