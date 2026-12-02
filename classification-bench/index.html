@@ -10,97 +10,170 @@ title: Classification Benchmark
     <thead>
       <tr>
         <th>Dataset</th>
-        <th>Samples</th>
+        <th>Total Samples</th>
+        <th>Train Samples</th>
+        <th>Test Samples</th>
         <th>Features</th>
         <th>Majority / Minority</th>
         <th>Imbalance Ratio</th>
         <th>SOURCE</th>
-        <th>Download</th>
+        <th>Train</th>
+        <th>Test</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td>monk_2</td>
         <td>432</td>
+        <td>432</td>
+        <td>—</td>
         <td>6</td>
         <td>228 / 204</td>
         <td>1.12</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=65" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/monk_2.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/monk_2.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/monk_2.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/monk_2.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
       <tr>
         <td>coil2000</td>
         <td>9822</td>
+        <td>9822</td>
+        <td>—</td>
         <td>85</td>
         <td>9236 / 586</td>
         <td>15.76</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=91" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/coil2000.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/coil2000.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/coil2000.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/coil2000.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
       <tr>
         <td>ring</td>
         <td>7400</td>
+        <td>7400</td>
+        <td>—</td>
         <td>20</td>
         <td>3736 / 3664</td>
         <td>1.02</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=106" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/ring.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/ring.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/ring.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/ring.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
       <tr>
         <td>phoneme</td>
         <td>5404</td>
+        <td>5404</td>
+        <td>—</td>
         <td>5</td>
         <td>3818 / 1586</td>
         <td>2.41</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=105" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/phoneme.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/phoneme.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/phoneme.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/phoneme.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
       <tr>
         <td>spambase</td>
         <td>4597</td>
+        <td>4597</td>
+        <td>—</td>
         <td>57</td>
         <td>2785 / 1812</td>
         <td>1.54</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=109" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/spambase.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/spambase.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/spambase.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/spambase.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
       <tr>
         <td>titanic</td>
         <td>2201</td>
+        <td>2201</td>
+        <td>—</td>
         <td>3</td>
         <td>1490 / 711</td>
         <td>2.10</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=189" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/titanic.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/titanic.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/titanic.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/titanic.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
       <tr>
         <td>twonorm</td>
         <td>7400</td>
+        <td>7400</td>
+        <td>—</td>
         <td>20</td>
         <td>3703 / 3697</td>
         <td>1.00</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=110" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/classification-bench/binary/twonorm.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/classification-bench/binary/twonorm.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/binary/twonorm.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/binary/twonorm.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
         </td>
       </tr>
     </tbody>
@@ -118,18 +191,56 @@ title: Classification Benchmark
     <thead>
       <tr>
         <th>Dataset</th>
-        <th>Samples</th>
+        <th>Total Samples</th>
+        <th>Train Samples</th>
+        <th>Test Samples</th>
         <th>Features</th>
         <th>Classes</th>
         <th>SOURCE</th>
-        <th>Download</th>
+        <th>Train</th>
+        <th>Test</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td colspan="6">No datasets available yet.</td>
+        <td>optdigits</td>
+        <td>5620</td>
+        <td>3823</td>
+        <td>1797</td>
+        <td>64</td>
+        <td>10</td>
+        <td><a href="https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits" target="_blank" rel="noopener noreferrer">UCI</a></td>
+        <td class="bench-actions">
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/multi-class/optdighits/optdigits_train.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/multi-class/optdighits/optdigits_train.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" data-download-select aria-label="Download dataset">
+            <option value="">Download</option>
+          <option value="{{ '/classification-bench/multi-class/optdighits/optdigits_test.csv' | relative_url }}">CSV</option>
+          <option value="{{ '/classification-bench/multi-class/optdighits/optdigits_test.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
       </tr>
     </tbody>
   </table>
   </div>
 </section>
+
+<script>
+document.querySelectorAll('[data-download-select]').forEach(function(select) {
+  select.addEventListener('change', function() {
+    if (!this.value) return;
+    const link = document.createElement('a');
+    link.href = this.value;
+    link.download = '';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    this.selectedIndex = 0;
+  });
+});
+</script>

@@ -64,7 +64,7 @@ body {
 }
 
 .hero-inner {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: 0 10px;
 }
@@ -112,7 +112,7 @@ body {
 .page-wrapper {
   display: flex;
   gap: 30px;
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 40px auto;
   padding: 0 10px;
   align-items: flex-start;
@@ -572,6 +572,30 @@ html[data-theme="dark"] .sidebar-card a:hover {
   text-transform: uppercase;
   font-size: 0.8rem;
   letter-spacing: 1px;
+}
+
+.bench-select {
+  max-width: 100%;
+  padding: 6px 28px 6px 10px;
+  border: 2px solid var(--border);
+  border-radius: 0;
+  background: var(--card);
+  color: var(--fg);
+  box-shadow: 3px 3px 0 var(--border);
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  cursor: pointer;
+}
+
+.bench-select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.bench-select:disabled {
+  opacity: 0.55;
+  cursor: default;
 }
 
 .bench-actions .bench-btn {

@@ -25,11 +25,29 @@ title: Regression Benchmark
         <td>usr</td>
         <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=49" target="_blank" rel="noopener noreferrer">KEEL</a></td>
         <td class="bench-actions">
-          <a class="bench-btn" href="{{ '/regression-bench/compactiv.csv' | relative_url }}" download><i class="fa-solid fa-file-csv"></i> CSV</a>
-          <a class="bench-btn" href="{{ '/regression-bench/compactiv.Rda' | relative_url }}" download><i class="fa-solid fa-file-arrow-down"></i> Rda</a>
+          <select class="bench-select" data-download-select aria-label="Download compactiv dataset">
+            <option value="">Download</option>
+            <option value="{{ '/regression-bench/compactiv.csv' | relative_url }}">CSV</option>
+            <option value="{{ '/regression-bench/compactiv.Rda' | relative_url }}">Rda</option>
+          </select>
         </td>
       </tr>
     </tbody>
   </table>
   </div>
 </section>
+
+<script>
+document.querySelectorAll('[data-download-select]').forEach(function(select) {
+  select.addEventListener('change', function() {
+    if (!this.value) return;
+    const link = document.createElement('a');
+    link.href = this.value;
+    link.download = '';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    this.selectedIndex = 0;
+  });
+});
+</script>
