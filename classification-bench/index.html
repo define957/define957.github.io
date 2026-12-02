@@ -176,6 +176,28 @@ title: Classification Benchmark
           </select>
         </td>
       </tr>
+      <tr>
+        <td>pima</td>
+        <td>768</td>
+        <td>768</td>
+        <td>—</td>
+        <td>8</td>
+        <td>500 / 268</td>
+        <td>1.87</td>
+        <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=21" target="_blank" rel="noopener noreferrer">KEEL</a></td>
+        <td class="bench-actions">
+          <select class="bench-select" data-download-select aria-label="Download pima dataset">
+            <option value="">Download</option>
+            <option value="{{ '/classification-bench/binary/pima.csv' | relative_url }}">CSV</option>
+            <option value="{{ '/classification-bench/binary/pima.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
+        </td>
+      </tr>
     </tbody>
   </table>
   </div>
