@@ -47,22 +47,24 @@ title: Classification Benchmark
       <tr>
         <td>coil_2000</td>
         <td>9822</td>
-        <td>9822</td>
-        <td>—</td>
+        <td>5822</td>
+        <td>4000</td>
         <td>85</td>
         <td>9236 / 586</td>
         <td>15.76</td>
-        <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=91" target="_blank" rel="noopener noreferrer">KEEL</a></td>
+        <td><a href="https://archive.ics.uci.edu/dataset/125/insurance+company+benchmark+coil+2000" target="_blank" rel="noopener noreferrer">UCI</a></td>
         <td class="bench-actions">
-          <select class="bench-select" data-download-select aria-label="Download dataset">
+          <select class="bench-select" data-download-select aria-label="Download coil_2000 training dataset">
             <option value="">Download</option>
-          <option value="{{ '/classification-bench/binary/coil_2000.csv' | relative_url }}">CSV</option>
-          <option value="{{ '/classification-bench/binary/coil_2000.Rda' | relative_url }}">Rda</option>
+            <option value="{{ '/classification-bench/binary/coil_2000_train.csv' | relative_url }}">CSV</option>
+            <option value="{{ '/classification-bench/binary/coil_2000_train.Rda' | relative_url }}">Rda</option>
           </select>
         </td>
         <td class="bench-actions">
-          <select class="bench-select" disabled aria-label="No test dataset available">
-            <option>Download</option>
+          <select class="bench-select" data-download-select aria-label="Download coil_2000 test dataset">
+            <option value="">Download</option>
+            <option value="{{ '/classification-bench/binary/coil_2000_test.csv' | relative_url }}">CSV</option>
+            <option value="{{ '/classification-bench/binary/coil_2000_test.Rda' | relative_url }}">Rda</option>
           </select>
         </td>
       </tr>
