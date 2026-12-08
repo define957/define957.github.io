@@ -114,13 +114,13 @@ title: Classification Benchmark
       </tr>
       <tr>
         <td>spambase</td>
-        <td>4597</td>
-        <td>4597</td>
+        <td>4601</td>
+        <td>4601</td>
         <td>—</td>
         <td>57</td>
-        <td>2785 / 1812</td>
+        <td>2788 / 1813</td>
         <td>1.54</td>
-        <td><a href="https://sci2s.ugr.es/keel/dataset.php?cod=109" target="_blank" rel="noopener noreferrer">KEEL</a></td>
+        <td><a href="https://archive.ics.uci.edu/dataset/94/spambase" target="_blank" rel="noopener noreferrer">UCI</a></td>
         <td class="bench-actions">
           <select class="bench-select" data-download-select aria-label="Download dataset">
             <option value="">Download</option>
@@ -192,6 +192,28 @@ title: Classification Benchmark
             <option value="">Download</option>
             <option value="{{ '/classification-bench/binary/pima.csv' | relative_url }}">CSV</option>
             <option value="{{ '/classification-bench/binary/pima.Rda' | relative_url }}">Rda</option>
+          </select>
+        </td>
+        <td class="bench-actions">
+          <select class="bench-select" disabled aria-label="No test dataset available">
+            <option>Download</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>QSAR_biodegradation</td>
+        <td>1055</td>
+        <td>1055</td>
+        <td>—</td>
+        <td>41</td>
+        <td>699 / 356</td>
+        <td>1.96</td>
+        <td><a href="https://archive.ics.uci.edu/dataset/254/qsar+biodegradation" target="_blank" rel="noopener noreferrer">UCI</a></td>
+        <td class="bench-actions">
+          <select class="bench-select" data-download-select aria-label="Download QSAR biodegradation dataset">
+            <option value="">Download</option>
+            <option value="{{ '/classification-bench/binary/QSAR_biodegradation.csv' | relative_url }}">CSV</option>
+            <option value="{{ '/classification-bench/binary/QSAR_biodegradation.Rda' | relative_url }}">Rda</option>
           </select>
         </td>
         <td class="bench-actions">
