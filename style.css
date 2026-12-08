@@ -574,6 +574,33 @@ html[data-theme="dark"] .sidebar-card a:hover {
   letter-spacing: 1px;
 }
 
+.bench-dataset-name {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.bench-samples {
+  display: flex;
+  gap: 16px;
+}
+
+.bench-samples > span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.bench-samples small {
+  color: var(--muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.bench-samples strong {
+  font-size: 0.9rem;
+}
+
 .bench-select {
   max-width: 100%;
   padding: 6px 28px 6px 10px;
